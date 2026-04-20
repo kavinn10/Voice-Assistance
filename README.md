@@ -1,1 +1,1 @@
-# Voice-Assistance
+install all required packages using pip
